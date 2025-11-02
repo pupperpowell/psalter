@@ -1,0 +1,1 @@
+ALTER TABLE `group` ADD `creator_id` text REFERENCES user(id);

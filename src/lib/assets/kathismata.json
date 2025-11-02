@@ -1,0 +1,559 @@
+{
+	"kathismata": [
+		{
+			"number": 1,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						1,
+						2,
+						3
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						4,
+						5,
+						6
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						7,
+						8
+					]
+				}
+			]
+		},
+		{
+			"number": 2,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						9,
+						10
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						11,
+						12,
+						13
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						14,
+						15,
+						16
+					]
+				}
+			]
+		},
+		{
+			"number": 3,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						17
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						18,
+						19,
+						20
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						21,
+						22,
+						23
+					]
+				}
+			]
+		},
+		{
+			"number": 4,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						24,
+						25,
+						26
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						27,
+						28,
+						29
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						30,
+						31
+					]
+				}
+			]
+		},
+		{
+			"number": 5,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						32,
+						33
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						34,
+						35
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						36
+					]
+				}
+			]
+		},
+		{
+			"number": 6,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						37,
+						38,
+						39
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						40,
+						41,
+						42
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						43,
+						44,
+						45
+					]
+				}
+			]
+		},
+		{
+			"number": 7,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						46,
+						47,
+						48
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						49,
+						50
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						51,
+						52,
+						53,
+						54
+					]
+				}
+			]
+		},
+		{
+			"number": 8,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						55,
+						56,
+						57
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						58,
+						59,
+						60
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						61,
+						62,
+						63
+					]
+				}
+			]
+		},
+		{
+			"number": 9,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						64,
+						65,
+						66
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						67
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						68,
+						69
+					]
+				}
+			]
+		},
+		{
+			"number": 10,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						70,
+						71
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						72,
+						73
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						74,
+						75,
+						76
+					]
+				}
+			]
+		},
+		{
+			"number": 11,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						77
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						78,
+						79,
+						80
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						81,
+						82,
+						83,
+						84
+					]
+				}
+			]
+		},
+		{
+			"number": 12,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						85,
+						86,
+						87
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						88
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						89,
+						90
+					]
+				}
+			]
+		},
+		{
+			"number": 13,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						91,
+						92,
+						93
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						94,
+						95,
+						96
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						97,
+						98,
+						99,
+						100
+					]
+				}
+			]
+		},
+		{
+			"number": 14,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						101,
+						102
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						103
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						104
+					]
+				}
+			]
+		},
+		{
+			"number": 15,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						105
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						106
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						107,
+						108
+					]
+				}
+			]
+		},
+		{
+			"number": 16,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						109,
+						110,
+						111
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						112,
+						113,
+						114
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						115,
+						116,
+						117
+					]
+				}
+			]
+		},
+		{
+			"number": 17,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						118
+					],
+					"verses": "1-72"
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						118
+					],
+					"verses": "73-131"
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						118
+					],
+					"verses": "132-176"
+				}
+			]
+		},
+		{
+			"number": 18,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						119,
+						120,
+						121,
+						122,
+						123
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						124,
+						125,
+						126,
+						127,
+						128
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						129,
+						130,
+						131,
+						132,
+						133
+					]
+				}
+			]
+		},
+		{
+			"number": 19,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						134,
+						135,
+						136
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						137,
+						138,
+						139
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						140,
+						141,
+						142
+					]
+				}
+			]
+		},
+		{
+			"number": 20,
+			"parts": [
+				{
+					"part": "i",
+					"psalms": [
+						143,
+						144
+					]
+				},
+				{
+					"part": "ii",
+					"psalms": [
+						145,
+						146,
+						147
+					]
+				},
+				{
+					"part": "iii",
+					"psalms": [
+						148,
+						149,
+						150
+					]
+				}
+			]
+		}
+	]
+}
